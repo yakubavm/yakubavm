@@ -149,27 +149,27 @@
 <rect x="279.9" y="302.8" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="279.9" y="320.7" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="279.9" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="279.9" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
+<rect x="279.9" y="356.5" width="9.5" height="9.5" rx="2" fill="#6553b4"/>
 <rect x="279.9" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="293.0" y="267.0" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
+<rect x="293.0" y="267.0" width="9.5" height="9.5" rx="2" fill="#6553b4"/>
 <rect x="293.0" y="284.9" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="293.0" y="302.8" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="293.0" y="320.7" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="293.0" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="293.0" y="356.5" width="9.5" height="9.5" rx="2" fill="#6553b4"/>
+<rect x="293.0" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="293.0" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="306.0" y="267.0" width="9.5" height="9.5" rx="2" fill="#6553b4"/>
+<rect x="306.0" y="267.0" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="306.0" y="284.9" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="306.0" y="302.8" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="306.0" y="320.7" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="306.0" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
+<rect x="306.0" y="338.6" width="9.5" height="9.5" rx="2" fill="#3c3367"/>
 <rect x="306.0" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="306.0" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="319.1" y="267.0" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="319.1" y="284.9" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="319.1" y="302.8" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="319.1" y="320.7" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="319.1" y="338.6" width="9.5" height="9.5" rx="2" fill="#3c3367"/>
+<rect x="319.1" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="319.1" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="319.1" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="332.1" y="267.0" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
@@ -345,14 +345,14 @@
 <rect x="645.3" y="302.8" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="645.3" y="320.7" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="645.3" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="645.3" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
+<rect x="645.3" y="356.5" width="9.5" height="9.5" rx="2" fill="#9970e3"/>
 <rect x="645.3" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="658.4" y="267.0" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="658.4" y="284.9" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="658.4" y="302.8" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="658.4" y="320.7" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="658.4" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<rect x="658.4" y="356.5" width="9.5" height="9.5" rx="2" fill="#9970e3"/>
+<rect x="658.4" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="658.4" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="671.4" y="267.0" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="671.4" y="284.9" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
@@ -389,13 +389,13 @@
 <rect x="723.6" y="338.6" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="723.6" y="356.5" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
 <rect x="723.6" y="374.4" width="9.5" height="9.5" rx="2" fill="#1c2532"/>
-<text x="149.4" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Feb</text>
-<text x="201.6" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Mar</text>
-<text x="253.8" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Apr</text>
-<text x="371.2" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Jun</text>
-<text x="423.5" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Jul</text>
-<text x="540.9" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Sep</text>
-<text x="658.4" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Nov</text>
+<text x="136.4" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Feb</text>
+<text x="188.6" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Mar</text>
+<text x="240.8" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Apr</text>
+<text x="358.2" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Jun</text>
+<text x="410.4" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Jul</text>
+<text x="527.9" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Sep</text>
+<text x="645.3" y="255" fill="#94a3b8" font-size="12" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="400" >Nov</text>
 <text x="45" y="420" fill="#94a3b8" font-size="14" font-family="Segoe UI,Inter,Arial,sans-serif" font-weight="400" >Sun  →  Sat    ·    Dots represent calendar days</text>
 <text x="797" y="263" fill="#e9f1ff" font-size="17" font-family="Segoe UI,Inter,Arial,sans-serif" font-weight="400" >Python</text>
 <text x="1113" y="263" fill="#94a3b8" font-size="16" font-family="Segoe UI,Inter,Arial,sans-serif" font-weight="400" text-anchor="end" >99.4%</text>
